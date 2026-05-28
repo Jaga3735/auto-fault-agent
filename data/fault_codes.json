@@ -1,0 +1,52 @@
+{
+    "P0300": {
+        "description": "Random/Multiple Cylinder Misfire Detected",
+        "system": "Engine",
+        "common_causes": [
+            "Faulty spark plugs",
+            "Bad ignition coil",
+            "Fuel injector issue"
+        ],
+        "severity": "high"
+    },
+    "P0171": {
+        "description": "System Too Lean (Bank 1)",
+        "system": "Fuel System",
+        "common_causes": [
+            "Vacuum leak",
+            "Faulty MAF sensor",
+            "Clogged fuel injectors"
+        ],
+        "severity": "medium"
+    },
+    "P0420": {
+        "description": "Catalyst System Efficiency Below Threshold",
+        "system": "Exhaust",
+        "common_causes": [
+            "Worn catalytic converter",
+            "Faulty O2 sensor",
+            "Engine misfires"
+        ],
+        "severity": "medium"
+    },
+    "P0700": {
+        "description": "Transmission Control System Malfunction",
+        "system": "Transmission",
+        "common_causes": [
+            "Low transmission fluid",
+            "Faulty solenoid",
+            "TCM failure"
+        ],
+        "severity": "high"
+    },
+    "P0011": {
+        "description": "Camshaft Position Timing Over-Advanced (Bank 1)",
+        "system": "Engine Timing",
+        "common_causes": [
+            "Low oil level",
+            "Faulty VVT solenoid",
+            "Worn timing chain"
+        ],
+        "severity": "high"
+    }
+}
